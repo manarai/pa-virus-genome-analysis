@@ -1,0 +1,5 @@
+# Tested with Python 3.13.18; transitive dependencies are not fully locked.
+# Install into a separate virtual environment, not the PHAROKKA environment.
+biopython==1.88
+matplotlib==3.11.2
+dna-features-viewer==3.1.5

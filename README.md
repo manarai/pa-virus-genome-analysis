@@ -26,6 +26,20 @@ Before submission, inspect the sequence joins and boundaries with the originatin
 
 Historical scripts, reports and logs intentionally preserve the paths and assumptions of the sandbox in which they were produced. In particular, `docs/original_assessment.md` predates the run, so its statement that PHAROKKA had not yet been run is historical, not the current status. Those paths are not portable instructions; use `workflow/` below. Original raw outputs are kept unchanged; no biological curation has been applied.
 
+## Preliminary two-panel figure
+
+`figures/PAvirus_preliminary_genome.png` shows the predicted gene map and GC content, and a local BLASTN comparison to [Pseudomonas phage L15, OQ992559.1](https://www.ncbi.nlm.nih.gov/nuccore/OQ992559.1). The figure, vector PDF/SVG, raw HSPs and script are included; see [figure methods and caption](docs/preliminary_figure_methods.md) and [alignment methods](docs/l15_alignment_methods.md). The two BLASTN HSPs have 98.637% and 97.365% identity individually; their arrangement suggests an apparent coordinate-origin offset but does not demonstrate circularity, physical topology or genome completeness. The HSP ribbons are endpoint spans, not base-by-base alignments or genome-wide ANI. Word-highlighted intervals are not unresolved N gaps.
+
+To recreate the figure in a separate Python environment, without changing the PHAROKKA environment:
+
+```bash
+python3 -m venv work/figure-venv
+work/figure-venv/bin/python -m pip install -r environment/figure_requirements.txt
+work/figure-venv/bin/python workflow/plot_pa_virus_figure.py
+```
+
+The plot was initially generated with Python 3.13.18, Matplotlib 3.11.2, Biopython 1.88 and DNA Features Viewer 3.1.5. The three principal libraries are pinned, while their transitive dependencies are not fully locked. The script overwrites its figure outputs, validates input identifiers, sequence hash and feature coordinates, and accepts alternative input and output paths via `--help`.
+
 ## Reproduce on Linux ARM64
 
 The locked environment is **Linux aarch64/ARM64 only**. Install [micromamba](https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html) and ensure `micromamba`, Python 3, GNU `tar`, `sha256sum`, and `md5sum` are available. Allow substantial disk space (at least 10 GB recommended for the environment, caches, archive, chunks, extracted database, and outputs) and network access to conda repositories and Zenodo. Versions, upstream file availability, external services, and resources may change. This lock is not portable to x86-64 or macOS; a separately validated environment is required there.

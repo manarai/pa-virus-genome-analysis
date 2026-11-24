@@ -1,0 +1,61 @@
+{
+  "status": "preliminary automated annotations; topology and genome completeness unverified",
+  "query_id": "PA_virus_provisional",
+  "query_length_bp": 71984,
+  "query_cds_count": 99,
+  "query_categories": {
+    "unknown function": 73,
+    "DNA, RNA and nucleotide metabolism": 12,
+    "tail": 2,
+    "lysis": 4,
+    "other": 2,
+    "moron, auxiliary metabolic gene and host takeover": 1,
+    "head and packaging": 5
+  },
+  "reference_id": "OQ992559.1",
+  "reference_length_bp": 71977,
+  "reference_cds_count": 89,
+  "hsp_count_shown": 2,
+  "hsp_minimum_alignment_columns": 1000,
+  "hsp_identity_range_percent": [
+    97.365,
+    98.637
+  ],
+  "hsp_interpretation": "BLASTN local HSP spans; identities are per HSP, not genome-wide ANI",
+  "gc_window_bp": 1000,
+  "gc_step_bp": 250,
+  "gc_denominator": "A/C/G/T bases only",
+  "gc_mean_percent": 54.93026228050678,
+  "highlight_coordinates": "1-based inclusive original Word sequence",
+  "highlight_intervals": [
+    [
+      43796,
+      43880
+    ],
+    [
+      44475,
+      44576
+    ],
+    [
+      45830,
+      45946
+    ],
+    [
+      71958,
+      71984
+    ]
+  ],
+  "input_sha256": {
+    "query_genbank": "927846eb163ac41b3b931c4fcde3d978863431b75b5c2ce34281811a761a4642",
+    "annotations_tsv": "1c1b9d94203fb1114a7be23ced0ad6d59595d72f94f07cc7cae98084d45c5987",
+    "reference_genbank": "0a39068f554eaa1fafc1d3cda7e8c5f96fd3f1eedaca44c4d119e6ce779a066b",
+    "alignment_tsv": "8fd93a66383e10a2cb09f28f09b9edcd6c484bd05469e82f4fddd62f69df77fc",
+    "highlight_metadata": "189d5a66736a8a4091bb3420f4132a57200c4cae616d0cacf13f216c5f398479"
+  },
+  "software": {
+    "python": "3.13.18",
+    "matplotlib": "3.11.2",
+    "biopython": "1.88",
+    "dna_features_viewer": "3.1.5"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "query": {
+    "path": "data/PA_virus_provisional.fasta",
+    "header": "PA_virus_provisional",
+    "length_bp": 71984,
+    "file_sha256": "4159fbcb5a842a63aebc71ab62b020c38120cb934f90a16645f46afc8dec3863",
+    "normalized_sequence_sha256": "140b7a34a40d53ff81ac90afd81acea74f1053fdb5db36538160511e7a146fe4",
+    "base_counts": {
+      "A": 16010,
+      "C": 19535,
+      "G": 20006,
+      "T": 16433
+    }
+  },
+  "reference": {
+    "fasta_path": "data/reference_Pseudomonas_phage_L15_OQ992559.1.fasta",
+    "genbank_path": "data/reference_Pseudomonas_phage_L15_OQ992559.1.gbk",
+    "header": "OQ992559.1 Pseudomonas phage L15, complete genome",
+    "genbank_version": "OQ992559.1",
+    "length_bp": 71977,
+    "fasta_file_sha256": "8700c3f992c26e128efbf5cb008d7d8b662817dcbe2635e6bfbf488843988dd3",
+    "genbank_file_sha256": "0a39068f554eaa1fafc1d3cda7e8c5f96fd3f1eedaca44c4d119e6ce779a066b",
+    "normalized_sequence_sha256": "d94f7a4448ca1d8a3c4ab4b04cdc4416dccd59f2b11d8851f549e448de451bea",
+    "fasta_equals_genbank_origin": true,
+    "base_counts": {
+      "A": 16008,
+      "C": 19546,
+      "G": 19993,
+      "T": 16430
+    }
+  },
+  "hsp_count": 2,
+  "hsps": [
+    {
+      "qseqid": "PA_virus_provisional",
+      "sseqid": "OQ992559.1",
+      "pident": 98.637,
+      "length": 59133,
+      "mismatch": 768,
+      "gapopen": 15,
+      "qstart": 1,
+      "qend": 59118,
+      "sstart": 12868,
+      "send": 71977,
+      "evalue": "0.0",
+      "bitscore": "1.030e+05",
+      "nident": 58327,
+      "gaps": 38,
+      "qlen": 71984,
+      "slen": 71977,
+      "sstrand": "plus",
+      "identity_percent_unrounded": 98.63697089611554,
+      "query_gap_bases": 15,
+      "subject_gap_bases": 23
+    },
+    {
+      "qseqid": "PA_virus_provisional",
+      "sseqid": "OQ992559.1",
+      "pident": 97.365,
+      "length": 12867,
+      "mismatch": 339,
+      "gapopen": 0,
+      "qstart": 59118,
+      "qend": 71984,
+      "sstart": 1,
+      "send": 12867,
+      "evalue": "0.0",
+      "bitscore": "21676",
+      "nident": 12528,
+      "gaps": 0,
+      "qlen": 71984,
+      "slen": 71977,
+      "sstrand": "plus",
+      "identity_percent_unrounded": 97.36535322919096,
+      "query_gap_bases": 0,
+      "subject_gap_bases": 0
+    }
+  ],
+  "query_coverage": {
+    "merged_intervals_1based_inclusive": [
+      [
+        1,
+        71984
+      ]
+    ],
+    "covered_bases": 71984,
+    "sum_of_hsp_interval_lengths": 71985,
+    "redundant_interval_base_count": 1,
+    "pairwise_overlap_intervals_1based_inclusive": [
+      [
+        59118,
+        59118
+      ]
+    ],
+    "sequence_length": 71984,
+    "coverage_percent": 100.0,
+    "paired_to_reference_nucleotide_bases": 71961,
+    "paired_to_reference_nucleotide_percent": 99.96804845521227
+  },
+  "reference_coverage": {
+    "merged_intervals_1based_inclusive": [
+      [
+        1,
+        71977
+      ]
+    ],
+    "covered_bases": 71977,
+    "sum_of_hsp_interval_lengths": 71977,
+    "redundant_interval_base_count": 0,
+    "pairwise_overlap_intervals_1based_inclusive": [],
+    "sequence_length": 71977,
+    "coverage_percent": 100.0,
+    "paired_to_query_nucleotide_bases": 71962,
+    "paired_to_query_nucleotide_percent": 99.97916000944747
+  },
+  "combined_hsp_alignment_column_identity": {
+    "identical_columns": 70855,
+    "all_alignment_columns": 72000,
+    "percent": 98.40972222222223,
+    "caveat": "HSP-column-weighted, not ANI; HSP overlap may duplicate query or reference positions."
+  },
+  "validation": "Each BLAST gapped sequence reproduces the source FASTA segment, with matching identity, mismatches, gap bases, gap opens, strand and reported lengths."
+}

@@ -1,0 +1,3 @@
+qseqid	sseqid	pident	length	mismatch	gapopen	qstart	qend	sstart	send	evalue	bitscore	nident	gaps	qlen	slen	sstrand	query_gap_bases	subject_gap_bases	identity_percent_unrounded
+PA_virus_provisional	OQ992559.1	98.637	59133	768	15	1	59118	12868	71977	0.0	1.030e+05	58327	38	71984	71977	plus	15	23	98.63697089611554
+PA_virus_provisional	OQ992559.1	97.365	12867	339	0	59118	71984	1	12867	0.0	21676	12528	0	71984	71977	plus	0	0	97.36535322919096

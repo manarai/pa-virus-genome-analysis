@@ -1,0 +1,22 @@
+HTTP/2 200 
+date: Tue, 24 Nov 2026 21:11:05 GMT
+server: Finatra
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+content-security-policy: upgrade-insecure-requests
+referrer-policy: origin-when-cross-origin
+ncbi-sid: [redacted session identifier]
+ncbi-phid: [redacted session identifier]
+content-type: text/plain
+cache-control: private
+x-ratelimit-limit: 3
+content-disposition: attachment; filename="sequence.fasta"
+x-ratelimit-remaining: 2
+access-control-allow-origin: *
+access-control-expose-headers: X-RateLimit-Limit,X-RateLimit-Remaining
+set-cookie: [redacted session identifier]
+vary: Accept-Encoding
+x-ua-compatible: IE=Edge
+x-xss-protection: 1; mode=block
+via: 1.1 google
+alt-svc: clear
+

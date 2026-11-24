@@ -1,0 +1,11 @@
+Preliminary figure validation (2026-11-24 UTC)
+
+Original plot generation: Python 3.13.18; Biopython 1.88; Matplotlib 3.11.2; DNA Features Viewer 3.1.5. The original PHAROKKA environment was not modified: DNA Features Viewer was installed into an isolated PYTHONPATH target.
+
+A separate Python 3.12.3 virtual environment was created and the three pinned requirements installed from the Python package index. The plotting script was run successfully with those dependencies and the saved inputs. A separately unpacked figure-only bundle also rendered successfully using this fresh environment. These checks establish software execution, not biological validity or bit-for-bit equality of raster/vector output across platforms.
+
+The full unittest suite passed with all optional plotting dependencies installed: 9 tests, 0 failures. In standard-library-only mode, the original 5 tests passed and 4 optional plotting tests were skipped. The plotting script compiled successfully.
+
+The local BLASTN alignment was independently rerun with blastn 2.12.0+ and the saved query/reference. Its extended and 12-column HSP tables were byte-identical to the original. The validator checked sequence equality, IDs, lengths, gapped segments, BTOP, gaps, mismatches, identity, and coverage; see docs/l15_alignment_methods.md. The query was not sent to any external search service.
+
+Topology, sequence completeness, and predicted functions remain unverified. The HSPs are local matches, not whole-genome ANI.
