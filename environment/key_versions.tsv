@@ -1,0 +1,14 @@
+component	version	source
+pharokka	1.10.1	results/pharokka_1795546210.0483391.log; provenance/run_metadata.txt
+mmseqs2	18.8cc5c	results/pharokka_1795546210.0483391.log; provenance/run_metadata.txt
+phanotate	1.6.7	results/pharokka_1795546210.0483391.log
+trnascan-se	2.0.13	results/pharokka_1795546210.0483391.log
+minced	0.4.2	results/pharokka_1795546210.0483391.log
+aragorn	1.2.41	results/pharokka_1795546210.0483391.log
+mash	2.3	results/pharokka_1795546210.0483391.log
+dnaapler	1.4.0	results/pharokka_1795546210.0483391.log
+pyrodigal	3.7.1	results/pharokka_1795546210.0483391.log
+pyrodigal-gv	0.3.2	results/pharokka_1795546210.0483391.log
+pyrodigal-rv	0.1.0	results/pharokka_1795546210.0483391.log
+pharokka-conda-package	1.10.1-pyhdfd78af_0	environment/recorded_conda_package_urls.txt
+mmseqs2-conda-package	18.8cc5c-h7645e38_0	environment/recorded_conda_package_urls.txt

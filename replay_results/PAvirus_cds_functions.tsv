@@ -1,0 +1,17 @@
+Description	Count	contig
+CDS	99	PA_virus_provisional
+connector	0	PA_virus_provisional
+DNA, RNA and nucleotide metabolism	12	PA_virus_provisional
+head and packaging	5	PA_virus_provisional
+integration and excision	0	PA_virus_provisional
+lysis	4	PA_virus_provisional
+moron, auxiliary metabolic gene and host takeover	1	PA_virus_provisional
+other	2	PA_virus_provisional
+tail	2	PA_virus_provisional
+transcription regulation	0	PA_virus_provisional
+unknown function	73	PA_virus_provisional
+tRNAs	0	PA_virus_provisional
+CRISPRs	0	PA_virus_provisional
+tmRNAs	0	PA_virus_provisional
+VFDB_Virulence_Factors	0	PA_virus_provisional
+CARD_AMR_Genes	0	PA_virus_provisional

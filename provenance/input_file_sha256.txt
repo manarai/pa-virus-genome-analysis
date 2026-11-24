@@ -1,0 +1,1 @@
+4159fbcb5a842a63aebc71ab62b020c38120cb934f90a16645f46afc8dec3863  /home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta

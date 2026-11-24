@@ -1,0 +1,31 @@
+2026-11-24 18:39:57.699 +00:00 | INFO     | pharokka.run:main:123 - Starting Pharokka v1.10.1
+2026-11-24 18:39:57.699 +00:00 | INFO     | pharokka.run:main:124 - Command executed: Namespace(infile='/home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta', outdir='/home/ubuntu/PA_virus_PHAROKKA/results', database='/home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases', threads=4, force=False, prefix='PAvirus', locustag='PAVTMP', gene_predictor='default', meta=False, split=False, coding_table='11', evalue='1E-05', fast=False, mmseqs2_only=False, meta_hmm=False, dnaapler=False, custom_hmm='', genbank=False, terminase=False, terminase_strand='nothing', terminase_start='nothing', skip_extra_annotations=False, skip_mash=False, minced_args='', mash_distance=0.2, trna_scan_model='general', keep_raw_prodigal=False, reverse_mmseqs2=False, sensitivity=8.5, citation=False)
+2026-11-24 18:39:57.699 +00:00 | INFO     | pharokka.run:main:125 - Repository homepage is https://github.com/gbouras13/pharokka
+2026-11-24 18:39:57.699 +00:00 | INFO     | pharokka.run:main:126 - Written by George Bouras: george.bouras@adelaide.edu.au
+2026-11-24 18:39:57.700 +00:00 | INFO     | pharokka.run:main:128 - Checking database installation in /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases.
+2026-11-24 18:39:57.700 +00:00 | INFO     | pharokka.run:main:131 - All databases have been successfully checked.
+2026-11-24 18:39:57.700 +00:00 | INFO     | pharokka.run:main:147 - Checking dependencies.
+2026-11-24 18:39:57.800 +00:00 | INFO     | pharokka.input_commands:check_dependencies:441 - Phanotate version found is v1.6.7
+2026-11-24 18:39:57.800 +00:00 | INFO     | pharokka.input_commands:check_dependencies:450 - Phanotate version is ok.
+2026-11-24 18:39:57.827 +00:00 | WARNING  | pharokka.input_commands:check_dependencies:492 - MMseqs2 version found is v20.ae60e
+2026-11-24 18:39:57.827 +00:00 | WARNING  | pharokka.input_commands:check_dependencies:493 - Pharokka is recommended to be run with MMseqs2 v18.8cc5c or newer
+2026-11-24 18:39:57.827 +00:00 | WARNING  | pharokka.input_commands:check_dependencies:496 - Using a different MMseqs2 version after v14-7e284 (October 13 2022) is likely to work with Pharokka without issue, but this cannot be guaranteed.
+2026-11-24 18:39:57.827 +00:00 | WARNING  | pharokka.input_commands:check_dependencies:499 - Using an MMseqs2 version before v14-7e284 (October 13 2022) will not work with Pharokka from v1.8.0 onwards.
+2026-11-24 18:39:57.827 +00:00 | WARNING  | pharokka.input_commands:check_dependencies:502 - If that is the case, please install a newer version of MMseqs2s.
+Traceback (most recent call last):
+  File "/home/ubuntu/pharokka_work/env/bin/pharokka", line 8, in <module>
+    sys.exit(pharokka_main())
+             ~~~~~~~~~~~~~^^
+  File "/home/ubuntu/pharokka_work/env/lib/python3.13/site-packages/pharokka_scripts.py", line 87, in pharokka_main
+    main()
+    ~~~~^^
+  File "/home/ubuntu/pharokka_work/env/lib/python3.13/site-packages/pharokka/cli.py", line 85, in main
+    _main()
+    ~~~~~^^
+  File "/home/ubuntu/pharokka_work/env/lib/python3.13/site-packages/pharokka/run.py", line 157, in main
+    ) = check_dependencies(args.skip_mash)
+        ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/pharokka_work/env/lib/python3.13/site-packages/pharokka/input_commands.py", line 507, in check_dependencies
+    f"MMseqs2 version found is v{mmseqs_major_version}.{mmseqs_minor_version}"
+                                 ^^^^^^^^^^^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'mmseqs_major_version' where it is not associated with a value

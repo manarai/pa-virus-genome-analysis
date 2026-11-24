@@ -1,0 +1,1 @@
+Command line: phanotate.py -f tabular -o /home/ubuntu/PA_virus_PHAROKKA/results/phanotate_out.txt /home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta

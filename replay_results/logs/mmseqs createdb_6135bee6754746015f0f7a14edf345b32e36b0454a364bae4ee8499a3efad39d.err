@@ -1,0 +1,1 @@
+Command line: mmseqs createdb /home/ubuntu/PA-virus-genome-analysis/work/replay/phanotate_aas_tmp.fasta /home/ubuntu/PA-virus-genome-analysis/work/replay/target_dir/target_seqs

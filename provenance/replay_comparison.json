@@ -1,0 +1,81 @@
+{
+  "baseline_cds_count": 99,
+  "replicate_cds_count": 99,
+  "sequences_equal": true,
+  "genbank_cds_features_equal": true,
+  "compared_tsv_fields": [
+    "start",
+    "stop",
+    "strand",
+    "phrog",
+    "annot",
+    "category",
+    "mmseqs_phrog",
+    "mmseqs_seqIdentity",
+    "mmseqs_eVal",
+    "pyhmmer_phrog",
+    "pyhmmer_evalue",
+    "vfdb_hit",
+    "CARD_hit",
+    "transl_table"
+  ],
+  "tsv_differences": [],
+  "selected_file_hashes": {
+    "PAvirus.gbk": {
+      "baseline_sha256": "927846eb163ac41b3b931c4fcde3d978863431b75b5c2ce34281811a761a4642",
+      "replicate_sha256": "927846eb163ac41b3b931c4fcde3d978863431b75b5c2ce34281811a761a4642",
+      "byte_identical": true
+    },
+    "PAvirus.gff": {
+      "baseline_sha256": "f269b79fd607eead3d6dcec731c8a1c63e554fce27c4ec59f46b1f8cfd4e12e3",
+      "replicate_sha256": "f269b79fd607eead3d6dcec731c8a1c63e554fce27c4ec59f46b1f8cfd4e12e3",
+      "byte_identical": true
+    },
+    "PAvirus.tbl": {
+      "baseline_sha256": "f6c4b51d230671a246d9ed6d9ace048cac1bb4c46724aea5d9ea581149534dcb",
+      "replicate_sha256": "f6c4b51d230671a246d9ed6d9ace048cac1bb4c46724aea5d9ea581149534dcb",
+      "byte_identical": true
+    },
+    "PAvirus_cds_final_merged_output.tsv": {
+      "baseline_sha256": "1c1b9d94203fb1114a7be23ced0ad6d59595d72f94f07cc7cae98084d45c5987",
+      "replicate_sha256": "1c1b9d94203fb1114a7be23ced0ad6d59595d72f94f07cc7cae98084d45c5987",
+      "byte_identical": true
+    },
+    "PAvirus_cds_functions.tsv": {
+      "baseline_sha256": "07be9b942527b60ad1ecc47634c24df584d6767481389363afc7db3862d732e7",
+      "replicate_sha256": "07be9b942527b60ad1ecc47634c24df584d6767481389363afc7db3862d732e7",
+      "byte_identical": true
+    },
+    "PAvirus_length_gc_cds_density.tsv": {
+      "baseline_sha256": "f70895ff5e68c67c3aeccc543731c7af2443e04e25d88f2c878544b72c62e97e",
+      "replicate_sha256": "f70895ff5e68c67c3aeccc543731c7af2443e04e25d88f2c878544b72c62e97e",
+      "byte_identical": true
+    },
+    "PAvirus_top_hits_mash_inphared.tsv": {
+      "baseline_sha256": "5eb3352e98680ac0679defd2fa69ceb73b021f27be2b08df86b6175a5aad9ef4",
+      "replicate_sha256": "5eb3352e98680ac0679defd2fa69ceb73b021f27be2b08df86b6175a5aad9ef4",
+      "byte_identical": true
+    },
+    "phanotate.faa": {
+      "baseline_sha256": "14967c8e75d54047445261de0ba8dfdb8290805dbd909983113f1b80854f05db",
+      "replicate_sha256": "14967c8e75d54047445261de0ba8dfdb8290805dbd909983113f1b80854f05db",
+      "byte_identical": true
+    },
+    "phanotate.ffn": {
+      "baseline_sha256": "9d88d793b0bf6c6c3e66e07af227b66c4eb8e1f99d38cade840aae56585f59f0",
+      "replicate_sha256": "9d88d793b0bf6c6c3e66e07af227b66c4eb8e1f99d38cade840aae56585f59f0",
+      "byte_identical": true
+    },
+    "top_hits_card.tsv": {
+      "baseline_sha256": "fad9224dfff32dbf725538093c7ef44e8f8817c788bb33ce7ecba455d1406042",
+      "replicate_sha256": "fad9224dfff32dbf725538093c7ef44e8f8817c788bb33ce7ecba455d1406042",
+      "byte_identical": true
+    },
+    "top_hits_vfdb.tsv": {
+      "baseline_sha256": "0a4aa86cac1680d6e122189d7db09dca744d901c6a09c5fa7863ad983247a847",
+      "replicate_sha256": "0a4aa86cac1680d6e122189d7db09dca744d901c6a09c5fa7863ad983247a847",
+      "byte_identical": true
+    }
+  },
+  "note": "Same-software repeatability is not independent biological validation."
+}

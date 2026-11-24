@@ -1,0 +1,90 @@
+2026-11-24 18:50:10.054 +00:00 | INFO     | pharokka.run:main:123 - Starting Pharokka v1.10.1
+2026-11-24 18:50:10.054 +00:00 | INFO     | pharokka.run:main:124 - Command executed: Namespace(infile='/home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta', outdir='/home/ubuntu/PA_virus_PHAROKKA/results', database='/home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases', threads=4, force=True, prefix='PAvirus', locustag='PAVTMP', gene_predictor='default', meta=False, split=False, coding_table='11', evalue='1E-05', fast=False, mmseqs2_only=False, meta_hmm=False, dnaapler=False, custom_hmm='', genbank=False, terminase=False, terminase_strand='nothing', terminase_start='nothing', skip_extra_annotations=False, skip_mash=False, minced_args='', mash_distance=0.2, trna_scan_model='general', keep_raw_prodigal=False, reverse_mmseqs2=False, sensitivity=8.5, citation=False)
+2026-11-24 18:50:10.054 +00:00 | INFO     | pharokka.run:main:125 - Repository homepage is https://github.com/gbouras13/pharokka
+2026-11-24 18:50:10.054 +00:00 | INFO     | pharokka.run:main:126 - Written by George Bouras: george.bouras@adelaide.edu.au
+2026-11-24 18:50:10.055 +00:00 | INFO     | pharokka.run:main:128 - Checking database installation in /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases.
+2026-11-24 18:50:10.055 +00:00 | INFO     | pharokka.run:main:131 - All databases have been successfully checked.
+2026-11-24 18:50:10.055 +00:00 | INFO     | pharokka.run:main:147 - Checking dependencies.
+2026-11-24 18:50:10.158 +00:00 | INFO     | pharokka.input_commands:check_dependencies:441 - Phanotate version found is v1.6.7
+2026-11-24 18:50:10.158 +00:00 | INFO     | pharokka.input_commands:check_dependencies:450 - Phanotate version is ok.
+2026-11-24 18:50:10.162 +00:00 | INFO     | pharokka.input_commands:check_dependencies:506 - MMseqs2 version found is v18.8cc5c
+2026-11-24 18:50:10.162 +00:00 | INFO     | pharokka.input_commands:check_dependencies:509 - MMseqs2 version is ok.
+2026-11-24 18:50:10.252 +00:00 | INFO     | pharokka.input_commands:check_dependencies:532 - tRNAscan-SE version found is v2.0.13
+2026-11-24 18:50:10.252 +00:00 | INFO     | pharokka.input_commands:check_dependencies:543 - tRNAscan-SE version is ok.
+2026-11-24 18:50:10.420 +00:00 | INFO     | pharokka.input_commands:check_dependencies:566 - MinCED version found is v0.4.2
+2026-11-24 18:50:10.420 +00:00 | INFO     | pharokka.input_commands:check_dependencies:577 - MinCED version is ok.
+2026-11-24 18:50:10.421 +00:00 | INFO     | pharokka.input_commands:check_dependencies:601 - ARAGORN version found is v1.2.41
+2026-11-24 18:50:10.421 +00:00 | INFO     | pharokka.input_commands:check_dependencies:612 - ARAGORN version is ok.
+2026-11-24 18:50:10.432 +00:00 | INFO     | pharokka.input_commands:check_dependencies:629 - mash version found is v2.3
+2026-11-24 18:50:10.432 +00:00 | INFO     | pharokka.input_commands:check_dependencies:636 - mash version is ok.
+2026-11-24 18:50:11.147 +00:00 | INFO     | pharokka.input_commands:check_dependencies:654 - Dnaapler version found is v1.4.0
+2026-11-24 18:50:11.147 +00:00 | INFO     | pharokka.input_commands:check_dependencies:663 - Dnaapler version is ok.
+2026-11-24 18:50:11.147 +00:00 | INFO     | pharokka.input_commands:check_dependencies:674 - Pyrodigal version is v3.7.1
+2026-11-24 18:50:11.147 +00:00 | INFO     | pharokka.input_commands:check_dependencies:675 - Pyrodigal version is ok.
+2026-11-24 18:50:11.147 +00:00 | INFO     | pharokka.input_commands:check_dependencies:686 - Pyrodigal_gv version is v0.3.2
+2026-11-24 18:50:11.147 +00:00 | INFO     | pharokka.input_commands:check_dependencies:687 - Pyrodigal_gv version is ok.
+2026-11-24 18:50:11.147 +00:00 | INFO     | pharokka.input_commands:check_dependencies:698 - Pyrodigal_rv version is v0.1.0
+2026-11-24 18:50:11.147 +00:00 | INFO     | pharokka.input_commands:check_dependencies:699 - Pyrodigal_rv version is ok.
+2026-11-24 18:50:11.147 +00:00 | INFO     | pharokka.input_commands:validate_fasta:266 - Checking input /home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta.
+2026-11-24 18:50:11.148 +00:00 | INFO     | pharokka.input_commands:validate_fasta:292 - Input /home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta is in FASTA format.
+2026-11-24 18:50:11.148 +00:00 | INFO     | pharokka.input_commands:validate_fasta:293 - All headers in /home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta are unique.
+2026-11-24 18:50:11.148 +00:00 | INFO     | pharokka.input_commands:validate_gene_predictor:319 - Phanotate will be used for gene prediction.
+2026-11-24 18:50:11.148 +00:00 | INFO     | pharokka.run:main:309 - Running Phanotate.
+2026-11-24 18:50:11.149 +00:00 | INFO     | pharokka.external_tools:run:47 - Started running phanotate.py -f fasta -o /home/ubuntu/PA_virus_PHAROKKA/results/phanotate_out_tmp.fasta /home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta ...
+2026-11-24 18:50:47.134 +00:00 | INFO     | pharokka.external_tools:run:49 - Done running phanotate.py -f fasta -o /home/ubuntu/PA_virus_PHAROKKA/results/phanotate_out_tmp.fasta /home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta
+2026-11-24 18:50:47.134 +00:00 | INFO     | pharokka.external_tools:run:47 - Started running phanotate.py -f tabular -o /home/ubuntu/PA_virus_PHAROKKA/results/phanotate_out.txt /home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta ...
+2026-11-24 18:51:23.007 +00:00 | INFO     | pharokka.external_tools:run:49 - Done running phanotate.py -f tabular -o /home/ubuntu/PA_virus_PHAROKKA/results/phanotate_out.txt /home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta
+2026-11-24 18:51:23.076 +00:00 | INFO     | pharokka.run:main:344 - Starting tRNA-scanSE.
+2026-11-24 18:51:23.076 +00:00 | INFO     | pharokka.external_tools:run:47 - Started running tRNAscan-SE --thread 4 -G -f /home/ubuntu/PA_virus_PHAROKKA/results/trnascan_out.sec -Q -j /home/ubuntu/PA_virus_PHAROKKA/results/trnascan_out.gff /home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta ...
+2026-11-24 18:51:23.298 +00:00 | INFO     | pharokka.external_tools:run:49 - Done running tRNAscan-SE --thread 4 -G -f /home/ubuntu/PA_virus_PHAROKKA/results/trnascan_out.sec -Q -j /home/ubuntu/PA_virus_PHAROKKA/results/trnascan_out.gff /home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta
+2026-11-24 18:51:23.298 +00:00 | INFO     | pharokka.processes:run_minced:832 - Running MinCED.
+2026-11-24 18:51:23.299 +00:00 | INFO     | pharokka.external_tools:run:47 - Started running minced /home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta /home/ubuntu/PA_virus_PHAROKKA/results/PAvirus_minced_spacers.txt /home/ubuntu/PA_virus_PHAROKKA/results/PAvirus_minced.gff ...
+2026-11-24 18:51:23.478 +00:00 | INFO     | pharokka.external_tools:run:49 - Done running minced /home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta /home/ubuntu/PA_virus_PHAROKKA/results/PAvirus_minced_spacers.txt /home/ubuntu/PA_virus_PHAROKKA/results/PAvirus_minced.gff
+2026-11-24 18:51:23.478 +00:00 | INFO     | pharokka.processes:run_aragorn:864 - Running Aragorn.
+2026-11-24 18:51:23.478 +00:00 | INFO     | pharokka.external_tools:run:47 - Started running aragorn -l -gcbact -w -m -o /home/ubuntu/PA_virus_PHAROKKA/results/PAvirus_aragorn.txt /home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta ...
+2026-11-24 18:51:23.508 +00:00 | INFO     | pharokka.external_tools:run:49 - Done running aragorn -l -gcbact -w -m -o /home/ubuntu/PA_virus_PHAROKKA/results/PAvirus_aragorn.txt /home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta
+2026-11-24 18:51:23.508 +00:00 | INFO     | pharokka.run:main:354 - Starting MMseqs2.
+2026-11-24 18:51:23.508 +00:00 | INFO     | pharokka.processes:run_mmseqs:652 - Running MMseqs2 on PHROG Database.
+2026-11-24 18:51:23.509 +00:00 | INFO     | pharokka.external_tools:run:47 - Started running mmseqs createdb /home/ubuntu/PA_virus_PHAROKKA/results/phanotate_aas_tmp.fasta /home/ubuntu/PA_virus_PHAROKKA/results/target_dir/target_seqs ...
+2026-11-24 18:51:23.528 +00:00 | INFO     | pharokka.external_tools:run:49 - Done running mmseqs createdb /home/ubuntu/PA_virus_PHAROKKA/results/phanotate_aas_tmp.fasta /home/ubuntu/PA_virus_PHAROKKA/results/target_dir/target_seqs
+2026-11-24 18:51:23.529 +00:00 | INFO     | pharokka.external_tools:run:47 - Started running mmseqs search -e 1E-05 /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases/phrogs_profile_db /home/ubuntu/PA_virus_PHAROKKA/results/target_dir/target_seqs /home/ubuntu/PA_virus_PHAROKKA/results/mmseqs/results_mmseqs /home/ubuntu/PA_virus_PHAROKKA/results/tmp_dir/ -s 8.5 --threads 4 ...
+2026-11-24 18:54:47.050 +00:00 | INFO     | pharokka.external_tools:run:49 - Done running mmseqs search -e 1E-05 /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases/phrogs_profile_db /home/ubuntu/PA_virus_PHAROKKA/results/target_dir/target_seqs /home/ubuntu/PA_virus_PHAROKKA/results/mmseqs/results_mmseqs /home/ubuntu/PA_virus_PHAROKKA/results/tmp_dir/ -s 8.5 --threads 4
+2026-11-24 18:54:47.051 +00:00 | INFO     | pharokka.external_tools:run:47 - Started running mmseqs createtsv /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases/phrogs_profile_db /home/ubuntu/PA_virus_PHAROKKA/results/target_dir/target_seqs /home/ubuntu/PA_virus_PHAROKKA/results/mmseqs/results_mmseqs /home/ubuntu/PA_virus_PHAROKKA/results/mmseqs_results.tsv --full-header --threads 4 ...
+2026-11-24 18:54:47.078 +00:00 | INFO     | pharokka.external_tools:run:49 - Done running mmseqs createtsv /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases/phrogs_profile_db /home/ubuntu/PA_virus_PHAROKKA/results/target_dir/target_seqs /home/ubuntu/PA_virus_PHAROKKA/results/mmseqs/results_mmseqs /home/ubuntu/PA_virus_PHAROKKA/results/mmseqs_results.tsv --full-header --threads 4
+2026-11-24 18:54:47.078 +00:00 | INFO     | pharokka.processes:run_mmseqs:652 - Running MMseqs2 on CARD Database.
+2026-11-24 18:54:47.079 +00:00 | INFO     | pharokka.external_tools:run:47 - Started running mmseqs createdb /home/ubuntu/PA_virus_PHAROKKA/results/phanotate_aas_tmp.fasta /home/ubuntu/PA_virus_PHAROKKA/results/CARD_target_dir/target_seqs ...
+2026-11-24 18:54:47.091 +00:00 | INFO     | pharokka.external_tools:run:49 - Done running mmseqs createdb /home/ubuntu/PA_virus_PHAROKKA/results/phanotate_aas_tmp.fasta /home/ubuntu/PA_virus_PHAROKKA/results/CARD_target_dir/target_seqs
+2026-11-24 18:54:47.091 +00:00 | INFO     | pharokka.external_tools:run:47 - Started running mmseqs search --min-seq-id 0.8 -c 0.4 /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases/CARD /home/ubuntu/PA_virus_PHAROKKA/results/CARD_target_dir/target_seqs /home/ubuntu/PA_virus_PHAROKKA/results/CARD/results_mmseqs /home/ubuntu/PA_virus_PHAROKKA/results/CARD_dir/ -s 8.5 --threads 4 ...
+2026-11-24 18:55:37.983 +00:00 | INFO     | pharokka.external_tools:run:49 - Done running mmseqs search --min-seq-id 0.8 -c 0.4 /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases/CARD /home/ubuntu/PA_virus_PHAROKKA/results/CARD_target_dir/target_seqs /home/ubuntu/PA_virus_PHAROKKA/results/CARD/results_mmseqs /home/ubuntu/PA_virus_PHAROKKA/results/CARD_dir/ -s 8.5 --threads 4
+2026-11-24 18:55:37.984 +00:00 | INFO     | pharokka.external_tools:run:47 - Started running mmseqs createtsv /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases/CARD /home/ubuntu/PA_virus_PHAROKKA/results/CARD_target_dir/target_seqs /home/ubuntu/PA_virus_PHAROKKA/results/CARD/results_mmseqs /home/ubuntu/PA_virus_PHAROKKA/results/CARD_results.tsv --full-header --threads 4 ...
+2026-11-24 18:55:37.994 +00:00 | INFO     | pharokka.external_tools:run:49 - Done running mmseqs createtsv /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases/CARD /home/ubuntu/PA_virus_PHAROKKA/results/CARD_target_dir/target_seqs /home/ubuntu/PA_virus_PHAROKKA/results/CARD/results_mmseqs /home/ubuntu/PA_virus_PHAROKKA/results/CARD_results.tsv --full-header --threads 4
+2026-11-24 18:55:37.994 +00:00 | INFO     | pharokka.processes:run_mmseqs:652 - Running MMseqs2 on VFDB Database.
+2026-11-24 18:55:37.995 +00:00 | INFO     | pharokka.external_tools:run:47 - Started running mmseqs createdb /home/ubuntu/PA_virus_PHAROKKA/results/phanotate_aas_tmp.fasta /home/ubuntu/PA_virus_PHAROKKA/results/VFDB_target_dir/target_seqs ...
+2026-11-24 18:55:38.016 +00:00 | INFO     | pharokka.external_tools:run:49 - Done running mmseqs createdb /home/ubuntu/PA_virus_PHAROKKA/results/phanotate_aas_tmp.fasta /home/ubuntu/PA_virus_PHAROKKA/results/VFDB_target_dir/target_seqs
+2026-11-24 18:55:38.017 +00:00 | INFO     | pharokka.external_tools:run:47 - Started running mmseqs search --min-seq-id 0.8 -c 0.4 /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases/vfdb /home/ubuntu/PA_virus_PHAROKKA/results/VFDB_target_dir/target_seqs /home/ubuntu/PA_virus_PHAROKKA/results/VFDB/results_mmseqs /home/ubuntu/PA_virus_PHAROKKA/results/VFDB_dir/ -s 8.5 --threads 4 ...
+2026-11-24 18:57:04.698 +00:00 | INFO     | pharokka.external_tools:run:49 - Done running mmseqs search --min-seq-id 0.8 -c 0.4 /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases/vfdb /home/ubuntu/PA_virus_PHAROKKA/results/VFDB_target_dir/target_seqs /home/ubuntu/PA_virus_PHAROKKA/results/VFDB/results_mmseqs /home/ubuntu/PA_virus_PHAROKKA/results/VFDB_dir/ -s 8.5 --threads 4
+2026-11-24 18:57:04.699 +00:00 | INFO     | pharokka.external_tools:run:47 - Started running mmseqs createtsv /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases/vfdb /home/ubuntu/PA_virus_PHAROKKA/results/VFDB_target_dir/target_seqs /home/ubuntu/PA_virus_PHAROKKA/results/VFDB/results_mmseqs /home/ubuntu/PA_virus_PHAROKKA/results/vfdb_results.tsv --full-header --threads 4 ...
+2026-11-24 18:57:04.716 +00:00 | INFO     | pharokka.external_tools:run:49 - Done running mmseqs createtsv /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases/vfdb /home/ubuntu/PA_virus_PHAROKKA/results/VFDB_target_dir/target_seqs /home/ubuntu/PA_virus_PHAROKKA/results/VFDB/results_mmseqs /home/ubuntu/PA_virus_PHAROKKA/results/vfdb_results.tsv --full-header --threads 4
+2026-11-24 18:57:04.717 +00:00 | INFO     | pharokka.run:main:391 - Running PyHMMER on PHROGs.
+2026-11-24 18:57:22.710 +00:00 | INFO     | pharokka.run:main:407 - Post Processing Output.
+2026-11-24 18:57:22.724 +00:00 | INFO     | pharokka.post_processing:create_mmseqs_tophits:2282 - Processing MMseqs2 outputs.
+2026-11-24 18:57:22.724 +00:00 | INFO     | pharokka.post_processing:create_mmseqs_tophits:2283 - Processing PHROGs output.
+2026-11-24 18:57:22.753 +00:00 | INFO     | pharokka.post_processing:process_vfdb_results:2595 - Processing VFDB output.
+2026-11-24 18:57:22.756 +00:00 | INFO     | pharokka.post_processing:process_vfdb_results:2792 - 0 VFDB virulence factors identified.
+2026-11-24 18:57:22.757 +00:00 | INFO     | pharokka.post_processing:process_card_results:2815 - Processing CARD output.
+2026-11-24 18:57:22.759 +00:00 | INFO     | pharokka.post_processing:process_card_results:3003 - 0 CARD AMR genes identified.
+2026-11-24 18:57:22.784 +00:00 | INFO     | pharokka.run:main:480 - Converting gff to genbank.
+2026-11-24 18:57:22.803 +00:00 | INFO     | pharokka.post_processing:extract_terl:2086 - Terminase large subunit found.
+2026-11-24 18:57:22.804 +00:00 | INFO     | pharokka.run:main:498 - Finding the closest match for each contig in INPHARED using mash.
+2026-11-24 18:57:22.805 +00:00 | INFO     | pharokka.external_tools:run:47 - Started running mash sketch /home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta -o /home/ubuntu/PA_virus_PHAROKKA/results/input_mash_sketch.msh -i ...
+2026-11-24 18:57:22.825 +00:00 | INFO     | pharokka.external_tools:run:49 - Done running mash sketch /home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta -o /home/ubuntu/PA_virus_PHAROKKA/results/input_mash_sketch.msh -i
+2026-11-24 18:57:22.826 +00:00 | INFO     | pharokka.external_tools:run_to_stdout:54 - Started running mash dist /home/ubuntu/PA_virus_PHAROKKA/results/input_mash_sketch.msh /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases/9Aug2025_genomes.fa.msh -d 0.2 -i ...
+2026-11-24 18:57:23.829 +00:00 | INFO     | pharokka.external_tools:run_to_stdout:56 - Done running mash dist /home/ubuntu/PA_virus_PHAROKKA/results/input_mash_sketch.msh /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases/9Aug2025_genomes.fa.msh -d 0.2 -i
+2026-11-24 18:57:23.883 +00:00 | INFO     | pharokka.run:main:520 - Pharokka has finished.
+2026-11-24 18:57:23.883 +00:00 | INFO     | pharokka.run:main:521 - Elapsed time: 433.84 seconds
+2026-11-24 18:57:23.883 +00:00 | INFO     | pharokka.run:main:523 - If you use Pharokka in your research, please cite:
+2026-11-24 18:57:23.883 +00:00 | INFO     | pharokka.run:main:524 - George Bouras, Roshan Nepal, Ghais Houtak, Alkis James Psaltis, Peter-John Wormald, Sarah Vreugde.
+2026-11-24 18:57:23.883 +00:00 | INFO     | pharokka.run:main:527 - Pharokka: a fast scalable bacteriophage annotation tool.
+2026-11-24 18:57:23.883 +00:00 | INFO     | pharokka.run:main:528 - Bioinformatics, Volume 39, Issue 1, January 2023, btac776.
+2026-11-24 18:57:23.883 +00:00 | INFO     | pharokka.run:main:529 - https://doi.org/10.1093/bioinformatics/btac776.
+2026-11-24 18:57:23.883 +00:00 | INFO     | pharokka.run:main:530 - You should also cite the full list of tools Pharokka uses, which can be found at https://github.com/gbouras13/pharokka#citation.

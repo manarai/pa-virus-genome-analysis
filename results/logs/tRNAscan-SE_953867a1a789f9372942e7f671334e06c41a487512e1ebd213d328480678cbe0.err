@@ -1,0 +1,24 @@
+
+tRNAscan-SE v.2.0.13 (Jul 2026) - scan sequences for transfer RNAs
+Copyright (C) 2026 Patricia Chan and Todd Lowe
+                   University of California Santa Cruz
+Freely distributed under the GNU General Public License (GPLv3)
+
+------------------------------------------------------------
+Sequence file(s) to search:        /home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta
+Search Mode:                       General
+Results written to:                Standard output
+Output format:                     Tabular
+Searching with:                    Infernal single-pass scan
+                                   Fast mode
+Covariance model:                  /home/ubuntu/pharokka_work/env/lib/tRNAscan-SE/models/TRNAinf.cm
+
+Temporary directory:               /tmp
+tRNA secondary structure
+    predictions saved to:          /home/ubuntu/PA_virus_PHAROKKA/results/trnascan_out.sec
+tRNA predictions saved to:         /home/ubuntu/PA_virus_PHAROKKA/results/trnascan_out.gff
+------------------------------------------------------------
+
+No tRNAs found.
+
+Command line: tRNAscan-SE --thread 4 -G -f /home/ubuntu/PA_virus_PHAROKKA/results/trnascan_out.sec -Q -j /home/ubuntu/PA_virus_PHAROKKA/results/trnascan_out.gff /home/ubuntu/PA_virus_PHAROKKA/input_PA_virus_provisional.fasta

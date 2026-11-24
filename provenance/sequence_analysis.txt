@@ -1,0 +1,23 @@
+paragraph_count 6
+table_count 0
+document_body_child_types ['p', 'p', 'p', 'p', 'p', 'p', 'sectPr']
+P0001 len=47 atgc_frac=0.127660 nonatgc=41 tabs=0 br=0 text='PA virus gap-filled using Eurofin DNA sequences' runs=[(26, None, None), (7, None, None), (14, None, None)]
+P0002 len=28 atgc_frac=0.071429 nonatgc=26 tabs=0 br=0 text='Final genome size: 71,984 bp' runs=[(28, None, None)]
+P0003 len=34 atgc_frac=0.264706 nonatgc=25 tabs=0 br=0 text='The black letters are UofU contigs' runs=[(22, None, None), (4, None, None), (8, None, None)]
+P0004 len=38 atgc_frac=0.236842 nonatgc=29 tabs=0 br=0 text='The gaps are indicated in green shades' runs=[(38, None, None)]
+P0005 len=0 atgc_frac=0.000000 nonatgc=0 tabs=0 br=0 text='' runs=[]
+P0006 len=71984 atgc_frac=1.000000 nonatgc=0 tabs=0 br=0 text='GTATTCTGAAGATCCAGCTGAATACGAAGCCAATGAATAGAATACCTATCACGGCTCCTGCTAGTGCCCCAGCACCGAACAATCCTTTCAGGACTCCCAT' runs=[(1894, None, None), (2417, None, None), (2412, None, None), (2404, None, None), (2431, None, None), (2384, None, None), (2401, None, None), (2414, None, None)]
+all_ACGT_paragraphs 1 first_last [6] [6]
+near_ACGT_paragraphs 1 first_last [6] [6]
+candidate_raw_chars 71984 run_colors Counter({'(default)': 71653, 'EE0000': 331})
+candidate_index_gaps []
+candidate_lengths_counter [(71984, 1)]
+sequence_len 71984
+sequence_sha256 140b7a34a40d53ff81ac90afd81acea74f1053fdb5db36538160511e7a146fe4
+base_counts {'G': 20006, 'T': 16433, 'A': 16010, 'C': 19535}
+non_ACGT []
+seq_start GTATTCTGAAGATCCAGCTGAATACGAAGCCAATGAATAGAATACCTATCACGGCTCCTGCTAGTGCCCCAGCACCGAACAATCCTTTCAGGACTCCCATGTGGACTCCTTACTTATTGT
+seq_end ATGAAGAAAGGGGGAGCTATTGCTCCCCCTCCTTCTTTCTGCTGAAGCAATACTTCAGCCATTCCCATCCTACCCAGCACAGGATAAGTAGCACGATGAACAGTGCTACTACTACGCCGA
+fasta_written /home/ubuntu/pa_genome_extracted.fasta bytes 72992
+core_xml <cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:dcmitype="http://purl.org/dc/dcmitype/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:title/><dc:subject/><dc:creator>Ruhul Kuddus</dc:creator><cp:keywords/><dc:description/><cp:lastModifiedBy>Ruhul Kuddus</cp:lastModifiedBy><cp:revision>4</cp:revision><dcterms:created xsi:type="dcterms:W3CDTF">2026-11-21T23:15:00Z</dcterms:created><dcterms:modified xsi:type="dcterms:W3CDTF">2026-11-22T00:28:00Z</dcterms:modified></cp:coreProperties>
+app_xml <Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties" xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes"><Template>Normal.dotm</Template><TotalTime>10</TotalTime><Pages>31</Pages><Words>10766</Words><Characters>61371</Characters><Application>Microsoft Office Word</Application><DocSecurity>0</DocSecurity><Lines>511</Lines><Paragraphs>143</Paragraphs><ScaleCrop>false</ScaleCrop><HeadingPairs><vt:vector size="2" baseType="variant"><vt:variant><vt:lpstr>Title</vt:lpstr></vt:variant><vt:variant><vt:i4>1</vt:i4></vt:variant></vt:vector></HeadingPairs><TitlesOfParts><vt:vector size="1" baseType="lpstr"><vt:lpstr/></vt:vector></TitlesOfParts><Company/><LinksUpToDate>false</LinksUpToDate><CharactersWithSpaces>71994</CharactersWithSpaces><SharedDoc>false</SharedDoc><HyperlinksChanged>false</HyperlinksChanged><AppVersion>16.0000</AppVersion></Properties>

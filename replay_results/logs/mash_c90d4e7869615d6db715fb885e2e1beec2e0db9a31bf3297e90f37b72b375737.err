@@ -1,0 +1,1 @@
+Command line: mash dist /home/ubuntu/PA-virus-genome-analysis/work/replay/input_mash_sketch.msh /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases/9Aug2025_genomes.fa.msh -d 0.2 -i

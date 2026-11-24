@@ -1,0 +1,10 @@
+test_cli_fasta_is_exact_reference_and_report_has_requested_fields (test_extract_genome.ExtractGenomeTests.test_cli_fasta_is_exact_reference_and_report_has_requested_fields) ... ok
+test_extraction_matches_reference_and_metadata (test_extract_genome.ExtractGenomeTests.test_extraction_matches_reference_and_metadata) ... ok
+test_exact_full_run_arguments (test_run_pharokka.WrapperTests.test_exact_full_run_arguments) ... ok
+test_existing_output_is_not_overwritten (test_run_pharokka.WrapperTests.test_existing_output_is_not_overwritten) ... ok
+test_wrong_tool_versions_are_rejected (test_run_pharokka.WrapperTests.test_wrong_tool_versions_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.114s
+
+OK

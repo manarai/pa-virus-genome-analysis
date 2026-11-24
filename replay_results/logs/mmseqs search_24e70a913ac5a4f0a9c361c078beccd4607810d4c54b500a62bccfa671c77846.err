@@ -1,0 +1,1 @@
+Command line: mmseqs search --min-seq-id 0.8 -c 0.4 /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases/vfdb /home/ubuntu/PA-virus-genome-analysis/work/replay/VFDB_target_dir/target_seqs /home/ubuntu/PA-virus-genome-analysis/work/replay/VFDB/results_mmseqs /home/ubuntu/PA-virus-genome-analysis/work/replay/VFDB_dir/ -s 8.5 --threads 4

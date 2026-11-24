@@ -1,0 +1,1 @@
+Command line: mmseqs search --min-seq-id 0.8 -c 0.4 /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases/CARD /home/ubuntu/PA_virus_PHAROKKA/results/CARD_target_dir/target_seqs /home/ubuntu/PA_virus_PHAROKKA/results/CARD/results_mmseqs /home/ubuntu/PA_virus_PHAROKKA/results/CARD_dir/ -s 8.5 --threads 4

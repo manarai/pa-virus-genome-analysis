@@ -1,0 +1,39 @@
+{
+  "fasta_id": "PA_virus_provisional",
+  "length_nt": 71984,
+  "input_and_gbk_sequences_match": true,
+  "sequence_sha256": "140b7a34a40d53ff81ac90afd81acea74f1053fdb5db36538160511e7a146fe4",
+  "gbk_topology_value_not_independently_validated": "linear",
+  "genbank_cds_count": 99,
+  "functional_categories": {
+    "unknown function": 73,
+    "DNA, RNA and nucleotide metabolism": 12,
+    "tail": 2,
+    "lysis": 4,
+    "other": 2,
+    "moron, auxiliary metabolic gene and host takeover": 1,
+    "head and packaging": 5
+  },
+  "missing_terminal_stop_cds": [
+    "PAVTMP_CDS_0001"
+  ],
+  "alternative_start_translation_mismatch_cds": [
+    "PAVTMP_CDS_0045",
+    "PAVTMP_CDS_0062",
+    "PAVTMP_CDS_0077",
+    "PAVTMP_CDS_0079",
+    "PAVTMP_CDS_0080",
+    "PAVTMP_CDS_0085",
+    "PAVTMP_CDS_0089",
+    "PAVTMP_CDS_0091"
+  ],
+  "other_translation_mismatch_cds": [],
+  "translation_exceptions": [
+    {
+      "locus_tag": "PAVTMP_CDS_0001",
+      "reason": "Final codon 'ATA' is not a stop codon"
+    }
+  ],
+  "feature_table_cds_count": 99,
+  "protein_fasta_count": 99
+}

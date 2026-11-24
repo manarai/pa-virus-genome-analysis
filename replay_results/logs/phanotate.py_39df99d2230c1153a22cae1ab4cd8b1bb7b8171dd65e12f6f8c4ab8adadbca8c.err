@@ -1,0 +1,1 @@
+Command line: phanotate.py -f fasta -o /home/ubuntu/PA-virus-genome-analysis/work/replay/phanotate_out_tmp.fasta /home/ubuntu/PA-virus-genome-analysis/data/PA_virus_provisional.fasta

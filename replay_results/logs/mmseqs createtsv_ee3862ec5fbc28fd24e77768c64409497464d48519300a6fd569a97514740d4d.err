@@ -1,0 +1,1 @@
+Command line: mmseqs createtsv /home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases/CARD /home/ubuntu/PA-virus-genome-analysis/work/replay/CARD_target_dir/target_seqs /home/ubuntu/PA-virus-genome-analysis/work/replay/CARD/results_mmseqs /home/ubuntu/PA-virus-genome-analysis/work/replay/CARD_results.tsv --full-header --threads 4
