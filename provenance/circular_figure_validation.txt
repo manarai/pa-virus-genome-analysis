@@ -1,0 +1,9 @@
+Circular-style figure validation (2026-11-24 UTC)
+
+The figure was generated from the original PA-virus PHAROKKA GenBank record and merged CDS TSV, plus original Word extraction metadata. Input sequence SHA-256 and all 99 CDS IDs, coordinates, strands, and categories were checked by the plotting workflow. Coordinate mapping uses a deliberate 18-degree open gap between the supplied sequence boundaries; it does not join or rotate the genome, create wraparound GC windows, or establish topology.
+
+Plot generation: Python 3.13.18, Biopython 1.88, Matplotlib 3.11.2, DNA Features Viewer 3.1.5. The script was independently executed in a separate Python 3.12.3 plotting environment and from a newly unpacked figure bundle. The figure was visually checked for layout.
+
+The full Python 3.12 plotting environment test suite passed: 12 tests, 0 failures. Standard-library-only mode passed 5 tests and skipped the 7 optional figure tests. The figure script compiled successfully. The circular coordinate tests check separation of the endpoints, plus/minus arrowheads, bounds handling, and no wraparound GC windows.
+
+This verifies execution and coordinate handling, not biological completeness, topology, or gene function.

@@ -40,6 +40,10 @@ work/figure-venv/bin/python workflow/plot_pa_virus_figure.py
 
 The plot was initially generated with Python 3.13.18, Matplotlib 3.11.2, Biopython 1.88 and DNA Features Viewer 3.1.5. The three principal libraries are pinned, while their transitive dependencies are not fully locked. The script overwrites its figure outputs, validates input identifiers, sequence hash and feature coordinates, and accepts alternative input and output paths via `--help`.
 
+### Circular-style coordinate view
+
+`figures/PAvirus_preliminary_circular.png` is an alternative display of the same sequence and predictions, with an explicit break between its supplied ends. **It does not establish circularity or an end-to-end connection.** From the same plotting environment, run `work/figure-venv/bin/python workflow/plot_pa_virus_circular.py` to regenerate the PNG, SVG, PDF, and metadata JSON. See [circular figure methods and caption](docs/preliminary_circular_figure.md) for track interpretation and coordinate conventions.
+
 ## Reproduce on Linux ARM64
 
 The locked environment is **Linux aarch64/ARM64 only**. Install [micromamba](https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html) and ensure `micromamba`, Python 3, GNU `tar`, `sha256sum`, and `md5sum` are available. Allow substantial disk space (at least 10 GB recommended for the environment, caches, archive, chunks, extracted database, and outputs) and network access to conda repositories and Zenodo. Versions, upstream file availability, external services, and resources may change. This lock is not portable to x86-64 or macOS; a separately validated environment is required there.

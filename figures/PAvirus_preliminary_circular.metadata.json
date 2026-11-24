@@ -1,0 +1,56 @@
+{
+  "query_length_bp": 71984,
+  "query_cds_count": 99,
+  "query_categories": {
+    "unknown function": 73,
+    "DNA, RNA and nucleotide metabolism": 12,
+    "tail": 2,
+    "lysis": 4,
+    "other": 2,
+    "moron, auxiliary metabolic gene and host takeover": 1,
+    "head and packaging": 5
+  },
+  "same_strand_lane_count": 2,
+  "gap_degrees": 18.0,
+  "gc_window_bp": 1000,
+  "gc_step_bp": 250,
+  "gc_mean_percent": 54.93026228050678,
+  "gc_radial_range_percent": [
+    40,
+    70
+  ],
+  "gc_denominator": "A/C/G/T bases only; windows do not wrap across ends",
+  "word_highlight_intervals_1based_inclusive": [
+    [
+      43796,
+      43880
+    ],
+    [
+      44475,
+      44576
+    ],
+    [
+      45830,
+      45946
+    ],
+    [
+      71958,
+      71984
+    ]
+  ],
+  "query_id": "PA_virus_provisional",
+  "status": "preliminary coordinate display; sequence ends not joined; topology and completeness unverified",
+  "coordinate_system": "Biopython 0-based half-open features; 1-based inclusive original Word highlights",
+  "display_orientation": "increasing coordinates clockwise; no sequence rotation",
+  "input_sha256": {
+    "query_genbank": "927846eb163ac41b3b931c4fcde3d978863431b75b5c2ce34281811a761a4642",
+    "annotations_tsv": "1c1b9d94203fb1114a7be23ced0ad6d59595d72f94f07cc7cae98084d45c5987",
+    "highlight_metadata": "189d5a66736a8a4091bb3420f4132a57200c4cae616d0cacf13f216c5f398479"
+  },
+  "software": {
+    "python": "3.13.18",
+    "matplotlib": "3.11.2",
+    "biopython": "1.88",
+    "dna_features_viewer": "3.1.5"
+  }
+}
