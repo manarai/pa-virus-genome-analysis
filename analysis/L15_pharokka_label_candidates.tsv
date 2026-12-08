@@ -1,0 +1,27 @@
+locus_tag	start_1based_inclusive	end_1based_inclusive	strand	phrog_category	predicted_product_tsv	phrog_id	genbank_product
+L15TMP_CDS_0004	2552	12748	+	DNA, RNA and nucleotide metabolism	virion RNA polymerase	2206	virion RNA polymerase
+L15TMP_CDS_0014	16213	16959	-	DNA, RNA and nucleotide metabolism	single strand DNA binding protein	743	single strand DNA binding protein
+L15TMP_CDS_0015	16986	17732	-	DNA, RNA and nucleotide metabolism	Sak4-like ssDNA annealing protein	124	Sak4-like ssDNA annealing protein
+L15TMP_CDS_0016	17769	19937	-	DNA, RNA and nucleotide metabolism	DNA primase	2135	DNA primase
+L15TMP_CDS_0017	19952	20962	-	DNA, RNA and nucleotide metabolism	exonuclease	2139	exonuclease
+L15TMP_CDS_0022	22162	23451	+	tail	tail fiber protein	496	tail fiber protein
+L15TMP_CDS_0025	24454	27684	+	tail	tail fiber protein	7697	tail fiber protein
+L15TMP_CDS_0029	28751	29263	+	lysis	Rz-like spanin	312	Rz-like spanin
+L15TMP_CDS_0032	30117	30434	-	lysis	holin	6854	holin
+L15TMP_CDS_0034	30791	32575	-	lysis	RIIB lysis inhibitor	2886	RIIB lysis inhibitor
+L15TMP_CDS_0035	32587	35103	-	lysis	RIIA lysis inhibitor	2979	RIIA lysis inhibitor
+L15TMP_CDS_0036	35107	35298	-	DNA, RNA and nucleotide metabolism	HNH endonuclease	10495	HNH endonuclease
+L15TMP_CDS_0039	35868	36359	-	DNA, RNA and nucleotide metabolism	dCMP deaminase	174	dCMP deaminase
+L15TMP_CDS_0040	36519	39134	-	DNA, RNA and nucleotide metabolism	DNA polymerase	23226	DNA polymerase
+L15TMP_CDS_0042	39661	40998	-	DNA, RNA and nucleotide metabolism	Dda-like helicase	325	Dda-like helicase
+L15TMP_CDS_0043	40917	42143	-	DNA, RNA and nucleotide metabolism	HNH endonuclease	1314	HNH endonuclease
+L15TMP_CDS_0045	42664	43734	-	other	ATPase	1297	ATPase
+L15TMP_CDS_0056	48273	49514	-	DNA, RNA and nucleotide metabolism	RNA polymerase	2051	RNA polymerase
+L15TMP_CDS_0060	50426	51343	-	DNA, RNA and nucleotide metabolism	N4-like RNA polymerase	2166	N4-like RNA polymerase
+L15TMP_CDS_0062	51757	52197	-	other	phosphatase	335	phosphatase
+L15TMP_CDS_0067	53327	53617	-	moron, auxiliary metabolic gene and host takeover	toxin	6271	toxin
+L15TMP_CDS_0090	60359	62011	+	head and packaging	terminase large subunit	38	terminase large subunit
+L15TMP_CDS_0091	62008	62742	+	head and packaging	virion structural protein	2125	virion structural protein
+L15TMP_CDS_0093	63532	65712	+	head and packaging	portal protein	1216	portal protein
+L15TMP_CDS_0096	67345	68544	+	head and packaging	major head protein	1357	major head protein
+L15TMP_CDS_0098	69270	70235	+	head and packaging	virion structural protein	2050	virion structural protein

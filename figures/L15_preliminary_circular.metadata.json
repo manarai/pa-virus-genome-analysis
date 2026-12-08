@@ -1,0 +1,66 @@
+{
+  "reference_accession": "OQ992559.1",
+  "length_bp": 71977,
+  "pharokka_predicted_cds_count": 99,
+  "original_ncbi_cds_count": 89,
+  "phrog_categories": {
+    "unknown function": 73,
+    "DNA, RNA and nucleotide metabolism": 12,
+    "tail": 2,
+    "lysis": 4,
+    "other": 2,
+    "moron, auxiliary metabolic gene and host takeover": 1,
+    "head and packaging": 5
+  },
+  "genbank_topology_annotation": "linear",
+  "gap_degrees": 18.0,
+  "same_strand_lane_count": 2,
+  "gc_window_bp": 1000,
+  "gc_step_bp": 250,
+  "gc_mean_percent": 54.93282576378565,
+  "gc_radial_range_percent": [
+    40,
+    70
+  ],
+  "gc_denominator": "A/C/G/T bases only; windows do not wrap across ends",
+  "callouts": {
+    "L15TMP_CDS_0004": {
+      "display_label": "Virion RNA polymerase",
+      "pharokka_annotation": "virion RNA polymerase"
+    },
+    "L15TMP_CDS_0016": {
+      "display_label": "DNA primase",
+      "pharokka_annotation": "DNA primase"
+    },
+    "L15TMP_CDS_0022": {
+      "display_label": "Tail fiber",
+      "pharokka_annotation": "tail fiber protein"
+    },
+    "L15TMP_CDS_0040": {
+      "display_label": "DNA polymerase",
+      "pharokka_annotation": "DNA polymerase"
+    },
+    "L15TMP_CDS_0067": {
+      "display_label": "Toxin (predicted)",
+      "pharokka_annotation": "toxin"
+    },
+    "L15TMP_CDS_0093": {
+      "display_label": "Portal protein",
+      "pharokka_annotation": "portal protein"
+    }
+  },
+  "status": "PHAROKKA predictions on published L15 reference; coordinate display does not establish topology",
+  "normalized_reference_sequence_sha256": "d94f7a4448ca1d8a3c4ab4b04cdc4416dccd59f2b11d8851f549e448de451bea",
+  "coordinate_system": "Biopython zero-based half-open feature locations; clockwise, unrotated sequence",
+  "input_sha256": {
+    "reference_genbank": "0a39068f554eaa1fafc1d3cda7e8c5f96fd3f1eedaca44c4d119e6ce779a066b",
+    "pharokka_genbank": "d7ead8dc9019713f6f382a9591ff6579aed0937a015da080197036d7c529c622",
+    "pharokka_annotations_tsv": "81dbafefd5145ac5ffb5a7d288429eed373d58f57dd40cdf608417c9045024c5"
+  },
+  "software": {
+    "python": "3.13.18",
+    "matplotlib": "3.11.2",
+    "biopython": "1.88",
+    "dna_features_viewer": "3.1.5"
+  }
+}

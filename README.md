@@ -16,6 +16,7 @@ Before submission, inspect the sequence joins and boundaries with the originatin
 | --- | --- |
 | `data/` | Original Word file, exact input FASTA, extraction metadata |
 | `results/` | Unmodified PHAROKKA output, annotations, sketches/hits, and per-tool logs |
+| `results_L15/` | Unmodified PHAROKKA output from an independent run on the public L15 reference |
 | `replay_results/` | Full unmodified output of the same-software repeat run |
 | `analysis/` | Derived spreadsheet-readable CDS summary and automated quality flags |
 | `workflow/` | Portable source extraction, database preparation, full annotation, summary, comparison and integrity scripts |
@@ -43,6 +44,8 @@ The plot was initially generated with Python 3.13.18, Matplotlib 3.11.2, Biopyth
 ### Circular-style coordinate view
 
 `figures/PAvirus_preliminary_circular.png` is an alternative display of the same sequence and predictions, with an explicit break between its supplied ends. **It does not establish circularity or an end-to-end connection.** From the same plotting environment, run `work/figure-venv/bin/python workflow/plot_pa_virus_circular.py` to regenerate the PNG, SVG, PDF, and metadata JSON. See [circular figure methods and caption](docs/preliminary_circular_figure.md) for track interpretation and coordinate conventions.
+
+`figures/L15_preliminary_circular.png` is the matching view of reference L15 (OQ992559.1), using its own new PHAROKKA predictions: 99 CDSs versus 89 CDS annotations in the original GenBank record. The source record is labeled linear; the open circular-style display does not establish topology. Run `work/figure-venv/bin/python workflow/plot_l15_circular.py` to regenerate it. See [L15 figure methods and run details](docs/l15_circular_figure.md).
 
 ## Reproduce on Linux ARM64
 

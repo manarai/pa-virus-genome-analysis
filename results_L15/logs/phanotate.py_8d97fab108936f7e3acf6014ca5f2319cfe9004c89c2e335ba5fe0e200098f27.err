@@ -1,0 +1,1 @@
+Command line: phanotate.py -f tabular -o /home/ubuntu/PA-virus-genome-analysis/work/l15_pharokka_run/phanotate_out.txt /home/ubuntu/PA-virus-genome-analysis/data/reference_Pseudomonas_phage_L15_OQ992559.1.fasta

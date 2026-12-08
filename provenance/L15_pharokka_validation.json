@@ -1,0 +1,64 @@
+{
+  "reference_id": "OQ992559.1",
+  "reference_topology": "linear",
+  "sequence_length_bp": 71977,
+  "sequence_sha256_ascii": "d94f7a4448ca1d8a3c4ab4b04cdc4416dccd59f2b11d8851f549e448de451bea",
+  "sequence_equality": "exact case-sensitive equality: source FASTA == source GenBank == output GenBank",
+  "coordinate_validation": "plot_pa_virus_figure.read_category_table and get_query_cds: identical unique locus tag sets, contiguous CDS, 1-based inclusive sorted start/stop, strand and category; additionally all CDS in bounds and contig matches",
+  "cds_count": 99,
+  "phrog_category_counts": {
+    "DNA, RNA and nucleotide metabolism": 12,
+    "head and packaging": 5,
+    "lysis": 4,
+    "moron, auxiliary metabolic gene and host takeover": 1,
+    "other": 2,
+    "tail": 2,
+    "unknown function": 73
+  },
+  "named_product_count": 26,
+  "product_disagreements": [],
+  "genbank_feature_type_counts": {
+    "CDS": 99
+  },
+  "settings": {
+    "software": "PHAROKKA 1.10.1",
+    "gene_caller": "PHANOTATE 1.6.7 (default)",
+    "mmseqs2": "18.8cc5c",
+    "database": "/home/ubuntu/pharokka_work/db/pharokka_v1.8.0_databases",
+    "threads": 4,
+    "prefix": "L15",
+    "locus_tag_prefix": "L15TMP (temporary)",
+    "meta": false,
+    "fast": false,
+    "force": false,
+    "dnaapler": false,
+    "terminase_reorientation": false,
+    "evalue": "1E-05",
+    "sensitivity": 8.5,
+    "translation_table": 11,
+    "other_settings": "default"
+  },
+  "pharokka_elapsed_seconds": 436.99,
+  "wall_time_seconds": 439.376,
+  "exit_code": 0,
+  "caveats": [
+    "Automated uncurated product predictions; L15TMP tags are temporary, not public accession locus tags.",
+    "Reference GenBank specifies linear topology; do not infer a joined circular molecule from a circular coordinate display.",
+    "Initial shell timing wrapper exited 127 because /usr/bin/time is absent; PHAROKKA did not start in that attempt. Bash builtin time was used for the successful run."
+  ],
+  "paths": {
+    "source_fasta": "data/reference_Pseudomonas_phage_L15_OQ992559.1.fasta",
+    "reference_genbank": "data/reference_Pseudomonas_phage_L15_OQ992559.1.gbk",
+    "output_genbank": "results_L15/L15.gbk",
+    "merged_cds_tsv": "results_L15/L15_cds_final_merged_output.tsv",
+    "console_log": "provenance/L15_pharokka_console.log",
+    "label_candidates": "analysis/L15_pharokka_label_candidates.tsv"
+  },
+  "file_sha256": {
+    "source_fasta": "8700c3f992c26e128efbf5cb008d7d8b662817dcbe2635e6bfbf488843988dd3",
+    "reference_genbank": "0a39068f554eaa1fafc1d3cda7e8c5f96fd3f1eedaca44c4d119e6ce779a066b",
+    "output_genbank": "d7ead8dc9019713f6f382a9591ff6579aed0937a015da080197036d7c529c622",
+    "merged_cds_tsv": "81dbafefd5145ac5ffb5a7d288429eed373d58f57dd40cdf608417c9045024c5"
+  },
+  "paths_base": "Repository root; the settings.database path is historical."
+}
